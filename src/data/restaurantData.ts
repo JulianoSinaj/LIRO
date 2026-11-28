@@ -531,7 +531,7 @@ export const signatureDishes: {
         en: "Whole grilled sea bream with lemon on a fish-shaped platter",
       },
     },
-    name: { sq: "Kocë në Zgarë", en: "Grilled Sea Bream" },
+    name: { sq: "Koce ne Zgarë", en: "Grilled Sea Bream" },
     description: {
       sq: "Peshku i ditës nga bregu i Vlorës, me vaj ulliri dhe limon.",
       en: "The day's catch from the Vlorë coast, olive oil and lemon.",
@@ -587,7 +587,7 @@ export const content = {
     },
     // Maksimumi 12 fjalë.
     subtitle: {
-      sq: "Mish i zgjedhur, peshk i Jonit dhe verë, mes ullinjve të Panaja.",
+      sq: "Mish i zgjedhur, peshk i Jonit dhe verë, mes ullinjve të Panajas.",
       en: "Selected meats, Ionian fish and fine wine, among Panaja's olive trees.",
     },
     cta: { sq: "Rezervo një Tavolinë", en: "Reserve a Table" },
