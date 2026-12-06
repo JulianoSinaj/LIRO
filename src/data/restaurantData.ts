@@ -359,6 +359,10 @@ export const menu: MenuCategory[] = [
         name: { sq: "Tiramisu", en: "Tiramisu" },
         price: 350,
       },
+      {
+        name: { sq: "Sorbeto", en: "Sorbet" },
+        price: 150,
+      },
     ],
   },
   {
